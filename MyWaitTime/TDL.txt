@@ -1,0 +1,42 @@
+TDL
+
+Faire attention est-ce que on embarque bien le fichier Config dans l'archive ? --> apparemment oui car ca fonctionne
+Problème affichage nom de l'arrêt Apple Watch : await stopsViewModel.loadStops() count est à 0 donc vide au premier lancement (comme dans la iOS app d'ailleurs)
+Trouver une autre façon de faire dans FavoritesView (sans stopsViewModel étranger)
+Code review (Tout comprendre, Factoriser les services, Uniformisez les noms des variables dans les services, Revoir tous les commentaires, Revoir la portée des variables / classes)
+Mettre la langue en fonction de la localisation de l'utilisateur
+Déployer l'app (TestFlight puis Apple Store Connect approval)
+Repo git et pipeline
+Accésoiremment faire le schéma d'archi pour faire comprendre à quelqu'un d'externe
+
+
+Je ne constate plus l'erreur/le warning ci-dessous
+Erreur refresh sur la watch :
+
+[WatchUI] loading departures for favorites (count=2): ["STIBBE:12118|STIBBE:151390", "STIBBE:8978|STIBBE:151370"]
+cache key: STIBBE:12118|STIBBE:151390,STIBBE:8978|STIBBE:151370
+(FavoritesViewModel) lastLoadedAt: Optional(2025-12-02 17:28:55 +0000)
+URL: https://external.transitapp.com/v3/public/stop_departures?global_stop_ids=STIBBE:12118,STIBBE:8978
+[WatchUI] departures loaded = 2
+ForEach<Array<ScheduleItem>, Int, HStack<TupleView<(ModifiedContent<ModifiedContent<Image, _EnvironmentKeyWritingModifier<Optional<Font>>>, _ForegroundStyleModifier<Color>>, Text)>>>: the ID 1764696600 occurs multiple times within the collection, this will give undefined results!
+
+Where it comes from
+• The log mentions ForEach<Array<ScheduleItem>, Int, …>: that’s SwiftUI telling you you’re iterating ScheduleItem and using Int as the ID.
+• In your code, that happens here, inside ItineraryView:
+
+• You first filter/sort scheduleItems into realUpcomingItems.
+• Then you render them with ForEach(realUpcomingItems, id: .arrivalTime).
+
+Why it warns
+• arrivalTime is not guaranteed to be unique. If two realtime predictions share the same arrival_time (common with minute-level granularity or multiple vehicles), you’ll give the same ID twice, which triggers the warning.
+
+How to fix
+Pick a stable unique identity for each ScheduleItem row. Options:
+
+1. Make ScheduleItem Identifiable with a composite id
+• If the API doesn’t give a unique identifier per prediction, compose one from the available fields. For example: arrivalTime + an index within the itinerary. Or if you later add fields (trip id, vehicle id), prefer those.
+
+2. Keep it local: use enumerated to create unique ids per row
+• This is simple and safe as long as the array order is stable for a given render.
+
+Given your current model (ScheduleItem only has arrivalTime, isRealTime, isCancelled), the minimal change is to use enumerated() in the ForEach so the ID is the index, not the arrivalTime.

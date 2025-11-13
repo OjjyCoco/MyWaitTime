@@ -1,0 +1,36 @@
+/* Tabs */
+"tab.search" = "Search";
+"tab.favorites" = "Favorites";
+"tab.settings" = "Settings";
+
+/* Generic loading */
+"loading.generic" = "Loading…";
+
+/* Common */
+"common.unknown" = "Unknown";
+
+/* Stops */
+"stops.selectNetworkHint" = "Select a transit network in Settings to search for stops.";
+"stops.searchPrompt" = "Search a stop";
+
+/* Departures */
+"departures.noRealtime" = "No real-time data";
+
+/* Time short units (used in formatted strings, simple placeholders) */
+"time.seconds.short" = "%d s";
+"time.minutesSeconds.short" = "%d m %02d s";
+
+/* Watch */
+"watch.addFavoritesHint" = "Add favorites on your iPhone to see them here.";
+"watch.noDeparturesForFavorites" = "No departures available for your favorites.";
+
+/* Settings */
+"settings.network.sectionTitle" = "Network";
+"settings.network.choose" = "Choose a network";
+"settings.network.searchPrompt" = "Search a network";
+"settings.network.title" = "Network";
+"settings.network.selected" = "Selected network:";
+
+/* Errors */
+"errors.departures.loadFailed" = "Unable to load departures";
+"errors.favorites.loadFailed" = "Unable to load your favorites";

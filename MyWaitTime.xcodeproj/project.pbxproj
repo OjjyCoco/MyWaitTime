@@ -1,0 +1,749 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D8B63FAF2ED0F46100EA54C8 /* MyWaitTime Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = D8FFBE592ECBB98F00E52AFB /* MyWaitTime Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D88317732EECB6FD0095D800 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8A6BABC2EC664EC00E04395 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D8A6BAC32EC664EC00E04395;
+			remoteInfo = MyWaitTime;
+		};
+		D8B63FB02ED0F46100EA54C8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8A6BABC2EC664EC00E04395 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D8FFBE582ECBB98F00E52AFB;
+			remoteInfo = "MyWaitTime Watch App";
+		};
+		D8B63FB62ED0F46700EA54C8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8A6BABC2EC664EC00E04395 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D861C6F42ECE67DB0034D7F9;
+			remoteInfo = MyWaitTimeWatchWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D8B63FB52ED0F46100EA54C8 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8FFBE642ECBB99000E52AFB /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 12;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				D8B63FAF2ED0F46100EA54C8 /* MyWaitTime Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D861C6F72ECE67DB0034D7F9 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		D861C6F92ECE67DB0034D7F9 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		D883176F2EECB6FD0095D800 /* MyWaitTimeiOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyWaitTimeiOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8A6BAC42EC664EC00E04395 /* MyWaitTime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyWaitTime.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8AFA0912ECF376600196549 /* MyWaitTimeWatchWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MyWaitTimeWatchWidgetExtension.entitlements; sourceTree = "<group>"; };
+		D8FFBE592ECBB98F00E52AFB /* MyWaitTime Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MyWaitTime Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D8AA83392ECFB98D0086636B /* Exceptions for "MyWaitTime" folder in "MyWaitTime" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				TDL.txt,
+			);
+			target = D8A6BAC32EC664EC00E04395 /* MyWaitTime */;
+		};
+		D8FFBE702ECBC44D00E52AFB /* Exceptions for "MyWaitTime" folder in "MyWaitTime Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				Localizable.strings,
+				Models/DeparturesModel.swift,
+				Models/FavoriteModel.swift,
+				Models/FavoritesManagerModel.swift,
+				Models/StopModel.swift,
+				Services/DeparturesService.swift,
+				Services/StopsService.swift,
+				ViewModels/DeparturesViewModel.swift,
+				ViewModels/FavoritesViewModel.swift,
+				ViewModels/StopsViewModel.swift,
+				Views/DeparturesView.swift,
+				Views/FavoritesView.swift,
+			);
+			platformFiltersByRelativePath = {
+				Assets.xcassets = (watchos, );
+			};
+			target = D8FFBE582ECBB98F00E52AFB /* MyWaitTime Watch App */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D88317702EECB6FD0095D800 /* MyWaitTimeiOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MyWaitTimeiOSTests;
+			sourceTree = "<group>";
+		};
+		D8A6BAC62EC664EC00E04395 /* MyWaitTime */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D8AA83392ECFB98D0086636B /* Exceptions for "MyWaitTime" folder in "MyWaitTime" target */,
+				D8FFBE702ECBC44D00E52AFB /* Exceptions for "MyWaitTime" folder in "MyWaitTime Watch App" target */,
+			);
+			path = MyWaitTime;
+			sourceTree = "<group>";
+		};
+		D8E66F892EE348D300A6BDDD /* Config */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Config;
+			sourceTree = "<group>";
+		};
+		D8FFBE5A2ECBB98F00E52AFB /* MyWaitTime Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "MyWaitTime Watch App";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D883176C2EECB6FD0095D800 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8A6BAC12EC664EC00E04395 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8FFBE562ECBB98F00E52AFB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D861C6F62ECE67DB0034D7F9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D861C6F72ECE67DB0034D7F9 /* WidgetKit.framework */,
+				D861C6F92ECE67DB0034D7F9 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D8A6BABB2EC664EC00E04395 = {
+			isa = PBXGroup;
+			children = (
+				D8E66F892EE348D300A6BDDD /* Config */,
+				D8AFA0912ECF376600196549 /* MyWaitTimeWatchWidgetExtension.entitlements */,
+				D8A6BAC62EC664EC00E04395 /* MyWaitTime */,
+				D8FFBE5A2ECBB98F00E52AFB /* MyWaitTime Watch App */,
+				D88317702EECB6FD0095D800 /* MyWaitTimeiOSTests */,
+				D861C6F62ECE67DB0034D7F9 /* Frameworks */,
+				D8A6BAC52EC664EC00E04395 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D8A6BAC52EC664EC00E04395 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D8A6BAC42EC664EC00E04395 /* MyWaitTime.app */,
+				D8FFBE592ECBB98F00E52AFB /* MyWaitTime Watch App.app */,
+				D883176F2EECB6FD0095D800 /* MyWaitTimeiOSTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D883176E2EECB6FD0095D800 /* MyWaitTimeiOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D88317772EECB6FD0095D800 /* Build configuration list for PBXNativeTarget "MyWaitTimeiOSTests" */;
+			buildPhases = (
+				D883176B2EECB6FD0095D800 /* Sources */,
+				D883176C2EECB6FD0095D800 /* Frameworks */,
+				D883176D2EECB6FD0095D800 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D88317742EECB6FD0095D800 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D88317702EECB6FD0095D800 /* MyWaitTimeiOSTests */,
+			);
+			name = MyWaitTimeiOSTests;
+			packageProductDependencies = (
+			);
+			productName = MyWaitTimeiOSTests;
+			productReference = D883176F2EECB6FD0095D800 /* MyWaitTimeiOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D8A6BAC32EC664EC00E04395 /* MyWaitTime */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8A6BACF2EC664ED00E04395 /* Build configuration list for PBXNativeTarget "MyWaitTime" */;
+			buildPhases = (
+				D8A6BAC02EC664EC00E04395 /* Sources */,
+				D8A6BAC12EC664EC00E04395 /* Frameworks */,
+				D8A6BAC22EC664EC00E04395 /* Resources */,
+				D8FFBE642ECBB99000E52AFB /* Embed Watch Content */,
+				D8B63FB52ED0F46100EA54C8 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D8B63FB12ED0F46100EA54C8 /* PBXTargetDependency */,
+				D8B63FB72ED0F46700EA54C8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D8A6BAC62EC664EC00E04395 /* MyWaitTime */,
+				D8E66F892EE348D300A6BDDD /* Config */,
+			);
+			name = MyWaitTime;
+			packageProductDependencies = (
+			);
+			productName = MyWaitTime;
+			productReference = D8A6BAC42EC664EC00E04395 /* MyWaitTime.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D8FFBE582ECBB98F00E52AFB /* MyWaitTime Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8FFBE672ECBB99000E52AFB /* Build configuration list for PBXNativeTarget "MyWaitTime Watch App" */;
+			buildPhases = (
+				D8FFBE552ECBB98F00E52AFB /* Sources */,
+				D8FFBE562ECBB98F00E52AFB /* Frameworks */,
+				D8FFBE572ECBB98F00E52AFB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D8E66F892EE348D300A6BDDD /* Config */,
+				D8FFBE5A2ECBB98F00E52AFB /* MyWaitTime Watch App */,
+			);
+			name = "MyWaitTime Watch App";
+			packageProductDependencies = (
+			);
+			productName = "MyWaitTimeWatch Watch App";
+			productReference = D8FFBE592ECBB98F00E52AFB /* MyWaitTime Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D8A6BABC2EC664EC00E04395 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					D883176E2EECB6FD0095D800 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = D8A6BAC32EC664EC00E04395;
+					};
+					D8A6BAC32EC664EC00E04395 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					D8FFBE582ECBB98F00E52AFB = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+				};
+			};
+			buildConfigurationList = D8A6BABF2EC664EC00E04395 /* Build configuration list for PBXProject "MyWaitTime" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D8A6BABB2EC664EC00E04395;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D8A6BAC52EC664EC00E04395 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D8A6BAC32EC664EC00E04395 /* MyWaitTime */,
+				D8FFBE582ECBB98F00E52AFB /* MyWaitTime Watch App */,
+				D883176E2EECB6FD0095D800 /* MyWaitTimeiOSTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D883176D2EECB6FD0095D800 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8A6BAC22EC664EC00E04395 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8FFBE572ECBB98F00E52AFB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D883176B2EECB6FD0095D800 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8A6BAC02EC664EC00E04395 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8FFBE552ECBB98F00E52AFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D88317742EECB6FD0095D800 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D8A6BAC32EC664EC00E04395 /* MyWaitTime */;
+			targetProxy = D88317732EECB6FD0095D800 /* PBXContainerItemProxy */;
+		};
+		D8B63FB12ED0F46100EA54C8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D8FFBE582ECBB98F00E52AFB /* MyWaitTime Watch App */;
+			targetProxy = D8B63FB02ED0F46100EA54C8 /* PBXContainerItemProxy */;
+		};
+		D8B63FB72ED0F46700EA54C8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			targetProxy = D8B63FB62ED0F46700EA54C8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D88317752EECB6FD0095D800 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4LV8BT3P48;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanheckmann.MyWaitTimeiOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyWaitTime.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyWaitTime";
+			};
+			name = Debug;
+		};
+		D88317762EECB6FD0095D800 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4LV8BT3P48;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanheckmann.MyWaitTimeiOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyWaitTime.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyWaitTime";
+			};
+			name = Release;
+		};
+		D8A6BACD2EC664ED00E04395 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = D8E66F892EE348D300A6BDDD /* Config */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4LV8BT3P48;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D8A6BACE2EC664ED00E04395 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = D8E66F892EE348D300A6BDDD /* Config */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4LV8BT3P48;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D8A6BAD02EC664ED00E04395 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = D8E66F892EE348D300A6BDDD /* Config */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = MyWaitTime/MyWaitTime.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4LV8BT3P48;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyWaitTime/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanheckmann.MyWaitTime;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D8A6BAD12EC664ED00E04395 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = D8E66F892EE348D300A6BDDD /* Config */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = MyWaitTime/MyWaitTime.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4LV8BT3P48;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyWaitTime/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanheckmann.MyWaitTime;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D8FFBE652ECBB99000E52AFB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = D8E66F892EE348D300A6BDDD /* Config */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIconWatch;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "MyWaitTime Watch App/MyWaitTime Watch App.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4LV8BT3P48;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "/Users/nathan/Documents/dev/MyWaitTime/MyWaitTime Watch App/InfoWatch.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = MyWaitTime;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.nathanheckmann.MyWaitTime;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanheckmann.MyWaitTime.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.6;
+			};
+			name = Debug;
+		};
+		D8FFBE662ECBB99000E52AFB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = D8E66F892EE348D300A6BDDD /* Config */;
+			baseConfigurationReferenceRelativePath = Secrets.xcconfig;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIconWatch;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "MyWaitTime Watch App/MyWaitTime Watch App.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4LV8BT3P48;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "/Users/nathan/Documents/dev/MyWaitTime/MyWaitTime Watch App/InfoWatch.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = MyWaitTime;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.nathanheckmann.MyWaitTime;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanheckmann.MyWaitTime.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.6;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D88317772EECB6FD0095D800 /* Build configuration list for PBXNativeTarget "MyWaitTimeiOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D88317752EECB6FD0095D800 /* Debug */,
+				D88317762EECB6FD0095D800 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8A6BABF2EC664EC00E04395 /* Build configuration list for PBXProject "MyWaitTime" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8A6BACD2EC664ED00E04395 /* Debug */,
+				D8A6BACE2EC664ED00E04395 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8A6BACF2EC664ED00E04395 /* Build configuration list for PBXNativeTarget "MyWaitTime" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8A6BAD02EC664ED00E04395 /* Debug */,
+				D8A6BAD12EC664ED00E04395 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8FFBE672ECBB99000E52AFB /* Build configuration list for PBXNativeTarget "MyWaitTime Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8FFBE652ECBB99000E52AFB /* Debug */,
+				D8FFBE662ECBB99000E52AFB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D8A6BABC2EC664EC00E04395 /* Project object */;
+}
