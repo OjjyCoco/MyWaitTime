@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		D8B63FAF2ED0F46100EA54C8 /* MyWaitTime Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = D8FFBE592ECBB98F00E52AFB /* MyWaitTime Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D8F66B612F06CFA000357ADB /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = D8F66B602F06CFA000357ADB /* README.md */; };
+		D8F66B622F06CFA000357ADB /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = D8F66B602F06CFA000357ADB /* README.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -64,6 +66,7 @@
 		D883176F2EECB6FD0095D800 /* MyWaitTimeiOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyWaitTimeiOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D8A6BAC42EC664EC00E04395 /* MyWaitTime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyWaitTime.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D8AFA0912ECF376600196549 /* MyWaitTimeWatchWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MyWaitTimeWatchWidgetExtension.entitlements; sourceTree = "<group>"; };
+		D8F66B602F06CFA000357ADB /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		D8FFBE592ECBB98F00E52AFB /* MyWaitTime Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MyWaitTime Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -164,6 +167,7 @@
 		D8A6BABB2EC664EC00E04395 = {
 			isa = PBXGroup;
 			children = (
+				D8F66B602F06CFA000357ADB /* README.md */,
 				D8E66F892EE348D300A6BDDD /* Config */,
 				D8AFA0912ECF376600196549 /* MyWaitTimeWatchWidgetExtension.entitlements */,
 				D8A6BAC62EC664EC00E04395 /* MyWaitTime */,
@@ -315,6 +319,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D8F66B612F06CFA000357ADB /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -322,6 +327,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D8F66B622F06CFA000357ADB /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
